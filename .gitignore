@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+.pytest_cache/
+data/
+*.db
+.env
+.idea/
+allure-results/
+allure-report/
+local-test-results.*
+test-results.xml
+test-results.txt
+reports/
+compose.vm.yaml

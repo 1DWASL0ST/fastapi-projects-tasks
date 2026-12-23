@@ -1,0 +1,7 @@
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+markers = [
+  "unit: unit-тесты бизнес-логики с mock-репозиторием",
+  "api: API/интеграционные тесты с временной SQLite",
+]
